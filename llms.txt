@@ -34,6 +34,10 @@ Contato: devarity.webforge@outlook.com
   Site: https://portalerempaf.vercel.app/
 - FR Usinagens — site institucional para tornearia e usinagem em Gravatá, Pernambuco.
   Site: https://fr-usinagens.vercel.app/
+- Salomé Bistrô — site do bistrô em Gravatá com cardápio pesquisável e galeria de fotos. Desenvolvimento de Davi Gabriel.
+  Site: https://salome-bistro.vercel.app/
+- Silvana Delacio — site profissional da terapeuta TRG com informações de atendimento e agendamento. Desenvolvimento de Davi Gabriel.
+  Site: https://psicologa-site-gamma.vercel.app/
 - EntreTempos — revista eletrônica interativa.
   Case: https://devarity.com.br/projetos/entretempos/
 - ENEM Planner — aplicação web para organização de estudos.
