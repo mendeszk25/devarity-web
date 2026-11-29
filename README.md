@@ -6,8 +6,6 @@ As referências antigas ao `workers.dev` estão em:
 
 - `index.html`
 - `llms.txt`
-- `projetos/atipicos-frios/index.html`
-- `projetos/cuidar-odontologia/index.html`
 - `projetos/entretempos/index.html`
 - `robots.txt`
 - `sitemap.xml`

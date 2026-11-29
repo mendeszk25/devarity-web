@@ -26,11 +26,11 @@ Contato: devarity.webforge@outlook.com
 
 ## Projetos selecionados
 
-- Cuidar Odontologia — site institucional para clínica odontológica.
-  Case: https://devarity.com.br/projetos/cuidar-odontologia/
+- ELO INSTITUCIONAL — site de um projeto de extensão da UFRB com ações, agenda, publicações e parcerias.
+  Projeto: https://devarity.com.br/projetos/elo-institucional/
 - Taiane Almeida — experiência editorial para autora e obra.
   Site: https://taianealmeida.com.br/
-- Portal EREMPAF — portal escolar com páginas por turma, calendário, avisos e autenticação.
+- Portal EREMPAF — portal escolar com notícias, acessos rápidos e páginas por turma com calendário e materiais.
   Site: https://portalerempaf.vercel.app/
 - FR Usinagens — site institucional para tornearia e usinagem em Gravatá, Pernambuco.
   Site: https://fr-usinagens.vercel.app/
