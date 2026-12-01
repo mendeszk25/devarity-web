@@ -1,11 +1,11 @@
-# Devarity Web
+# Devarity
 
-> Devarity Web é um estúdio de desenvolvimento web fundado em 2026 em Gravatá, Pernambuco, Brasil, por Davi Gabriel e Murilo Gabriel. A Devarity cria sites profissionais, sistemas web sob medida, automações, agendamentos, lojas, catálogos digitais e experiências digitais para marcas e empresas.
+> Devarity (também conhecida como Devarity Web) é um estúdio de desenvolvimento web fundado em 2026 em Gravatá, Pernambuco, Brasil, por Davi Gabriel e Murilo Gabriel. A Devarity cria sites profissionais, sistemas web sob medida, automações, agendamentos, lojas, catálogos digitais e experiências digitais para marcas e empresas.
 
 Site oficial: https://devarity.com.br/
 Página oficial sobre a Devarity: https://devarity.com.br/sobre/
-Nome principal: Devarity Web
-Nome curto: Devarity
+Nome principal: Devarity
+Nome alternativo: Devarity Web
 Idioma principal: pt-BR
 Localidade: Gravatá, Pernambuco, Brasil
 Instagram oficial: https://www.instagram.com/devarityweb/
